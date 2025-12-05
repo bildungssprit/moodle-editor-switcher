@@ -1,4 +1,4 @@
-//<script> // entferne im moodle textblock die ersten beiden "Forward-Slashes (//)"
+//<script> // entferne im moodle textblock die ersten beiden "Forward-Slashes (//)" vor dem <script> Tag.
 
 
 /*******************************************************
